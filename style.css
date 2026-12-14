@@ -1,0 +1,268 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #e8f1ff, #f4edff);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #263b59;
+    min-height: 100vh;
+}
+
+
+/* CABEÇALHO */
+
+header {
+    background: linear-gradient(120deg, #315caa, #758be0);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    box-shadow: 0 4px 15px rgba(49, 92, 170, 0.2);
+}
+
+header h1 {
+    font-size: 38px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 17px;
+    opacity: 0.9;
+}
+
+
+/* CONTAINER */
+
+.container {
+    max-width: 1050px;
+}
+
+
+/* PESQUISA */
+
+.pesquisa {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    margin-top: 35px;
+    box-shadow: 0 8px 25px rgba(50, 80, 140, 0.08);
+}
+
+.pesquisa h3 {
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #315caa;
+}
+
+.form-control {
+    border: 1px solid #dce5f5;
+    padding: 13px;
+    border-radius: 10px 0 0 10px;
+    box-shadow: none !important;
+}
+
+.form-control:focus {
+    border-color: #758be0;
+}
+
+.btn-primary {
+    background: #5275c7;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 0 10px 10px 0;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: #315caa;
+    transform: translateY(-2px);
+}
+
+
+/* TÍTULOS */
+
+.titulo {
+    color: #315caa;
+    font-weight: 750;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+
+/* CARROSSEL */
+
+.carousel {
+    margin-top: 20px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(40, 60, 110, 0.15);
+}
+
+.carousel img {
+    height: 420px;
+    object-fit: cover;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: rgba(30, 55, 100, 0.5);
+    border-radius: 50%;
+    padding: 20px;
+    background-size: 55%;
+}
+
+
+/* TEMPO ATUAL */
+
+.weather-card {
+    background: linear-gradient(135deg, #ffffff, #eef3ff);
+    border-radius: 22px;
+    padding: 35px 20px;
+    margin-top: 30px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(50, 80, 140, 0.09);
+    transition: 0.3s;
+}
+
+.weather-card:hover {
+    transform: translateY(-4px);
+}
+
+.weather-card h3 {
+    color: #315caa;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.weather-card img {
+    width: 90px;
+}
+
+.temperatura {
+    font-size: 65px;
+    font-weight: 800;
+    color: #315caa;
+    margin: 5px 0;
+}
+
+.weather-card h5 {
+    text-transform: capitalize;
+    color: #687b9a;
+    margin-bottom: 20px;
+}
+
+.weather-card p {
+    color: #536783;
+    font-size: 16px;
+    margin: 8px;
+}
+
+
+/* PREVISÃO DOS 5 DIAS */
+
+.previsao {
+    display: flex;
+    gap: 18px;
+    overflow-x: auto;
+    padding: 15px 3px 25px;
+}
+
+.dia {
+    background: white;
+    border-radius: 18px;
+    padding: 22px 15px;
+    min-width: 155px;
+    flex: 1;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(50, 80, 140, 0.08);
+    transition: 0.3s;
+}
+
+.dia:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(50, 80, 140, 0.15);
+}
+
+.dia h5 {
+    color: #315caa;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: capitalize;
+}
+
+.dia img {
+    width: 75px;
+}
+
+.dia h3 {
+    color: #315caa;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.dia p {
+    color: #687b9a;
+    font-size: 14px;
+    margin: 8px 0;
+    text-transform: capitalize;
+}
+
+
+/* MENSAGENS */
+
+#mensagem {
+    color: #d34b65;
+    margin-top: 12px;
+    font-weight: 600;
+}
+
+
+/* RODAPÉ */
+
+footer {
+    background: #315caa;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 45px;
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+
+/* TELEMÓVEIS E TABLETS */
+
+@media (max-width: 768px) {
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    .carousel img {
+        height: 270px;
+    }
+
+    .pesquisa {
+        padding: 20px;
+    }
+
+    .temperatura {
+        font-size: 50px;
+    }
+
+    .dia {
+        min-width: 140px;
+    }
+
+}
